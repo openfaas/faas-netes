@@ -1,7 +1,7 @@
 apiVersion: v1
 description: Invoke OpenFaaS functions from Google Cloud Pub/Sub messages.
 name: gcp-pubsub-connector
-version: 0.0.1
+version: 0.0.2
 sources:
 - https://github.com/openfaas/faas-netes
 home: https://www.openfaas.com

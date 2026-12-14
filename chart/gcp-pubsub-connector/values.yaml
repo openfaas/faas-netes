@@ -14,7 +14,7 @@ subscriptions: []
 # to connect to Pub/Sub
 gcpCredentialsSecret: gcp-pubsub-credentials
 
-image: ghcr.io/openfaasltd/gcp-pubsub-connector:0.0.1
+image: ghcr.io/openfaasltd/gcp-pubsub-connector:0.0.2
 
 # The number of replicas of the connector.
 replicas: 1
