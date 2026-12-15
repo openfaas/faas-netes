@@ -15,20 +15,9 @@ You do not need to use OpenFaaS to install this chart and use the headroom-contr
 
   Obtain a license or trial at https://openfaas.com/pricing
 
-If you're not an OpenFaaS Standard or OpenFaaS for Enterprises customer, you can [purchase a license here](https://subscribe.openfaas.com/). Click the "Headroom Controller" option.
+If you're not an OpenFaaS Standard or OpenFaaS for Enterprises customer, you can [purchase a license here](https://buy.polar.sh/polar_cl_PLExMF6na9CXv8rhyF6hTOnqtOBlLAWs5iFy32ERqyO).
 
 A license is required for each cluster/installation.
-
-You can build a direct checkout link as follows, changing `?quantity=N` for instance:
-
-```
-# 2x clusters:
-https://subscribe.openfaas.com/checkout/buy/6f00c083-378f-41dd-ab01-aaf2ebfac73f?quantity=2
-
-
-# 3x clusters:
-https://subscribe.openfaas.com/checkout/buy/6f00c083-378f-41dd-ab01-aaf2ebfac73f?quantity=2
-```
 
 ## Demo
 
@@ -58,7 +47,7 @@ kubectl create secret generic \
   --from-file license=$HOME/.openfaas/LICENSE
 ```
 
-> OpenFaaS customers - use your existing license key for the specific environment. If you're not an OpenFaaS customer, use the key you received from LemonSqueezy via email.
+> OpenFaaS customers - use your existing license key for the specific environment. If you're not an OpenFaaS customer, use the key you received after purchase.
 
 Install with defaults:
 
